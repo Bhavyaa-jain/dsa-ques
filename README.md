@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
