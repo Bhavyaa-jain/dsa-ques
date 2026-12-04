@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0031-next-permutation) |
+| [0035-search-insert-position](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0046-permutations) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0287-find-the-duplicate-number) |
