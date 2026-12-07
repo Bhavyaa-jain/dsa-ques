@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0131-palindrome-partitioning) |
 | [0509-fibonacci-number](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Math
 |  |
 | ------- |
@@ -312,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0014-longest-common-prefix) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
