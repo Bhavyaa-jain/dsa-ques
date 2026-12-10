@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2965-find-missing-and-repeated-values) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2295-replace-elements-in-an-array](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2596-check-knight-tour-configuration) |
 ## Hash Table
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0142-linked-list-cycle-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/0567-permutation-in-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Bhavyaa-jain/dsa-ques/tree/master/2965-find-missing-and-repeated-values) |
 ## Sliding Window
 |  |
